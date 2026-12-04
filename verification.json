@@ -1,0 +1,47 @@
+{
+  "example": {
+    "example_ready": 9,
+    "stream_matches_batch_on_example": true,
+    "stream_gap_reinitializes_history": true,
+    "malformed_and_invalid_sensor_lines_ignored": true
+  },
+  "archive_replay": {
+    "forward_1": {
+      "windows": 3196,
+      "max_absolute_probability_error": 0.0,
+      "exact_decision_match": true
+    },
+    "forward_2": {
+      "windows": 2795,
+      "max_absolute_probability_error": 0.0,
+      "exact_decision_match": true
+    },
+    "forward_3": {
+      "windows": 2445,
+      "max_absolute_probability_error": 3.973642981325298e-08,
+      "exact_decision_match": true
+    },
+    "forward_4": {
+      "windows": 1663,
+      "max_absolute_probability_error": 2.4835268563894175e-09,
+      "exact_decision_match": true
+    },
+    "paper_common_cohort": {
+      "windows": 9631,
+      "confusion_tn_fp_fn_tp": [
+        1397,
+        75,
+        939,
+        7220
+      ],
+      "balanced_accuracy": 0.9169806398775425,
+      "macro_f1": 0.8340522034489997
+    }
+  },
+  "environments": {
+    "python": "3.12.5",
+    "torch": "2.12.0+cpu",
+    "numpy": "2.2.2",
+    "pandas": "3.0.3"
+  }
+}

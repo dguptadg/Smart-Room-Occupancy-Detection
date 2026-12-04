@@ -1,0 +1,282 @@
+{
+  "architecture": "dual-stream SENSENet TCN-MLP",
+  "parameters_per_member": 22721,
+  "architecture_source_sha256": "7e630a9a03a912704ff353f38cbd4f5148eff4a765c6c3200cd658d3fddd4932",
+  "threshold": 0.5,
+  "default": "forward_4",
+  "models": {
+    "forward_1": {
+      "source_recordings": [
+        "first_day",
+        "second_night",
+        "third_day",
+        "fourth_night",
+        "fifth_day",
+        "sixth_day",
+        "seventh_night",
+        "eighth_day",
+        "ninth_night",
+        "tenth_day",
+        "eleventh_day",
+        "twelfth_night",
+        "thirteenth_day",
+        "fourteenth_day"
+      ],
+      "members": [
+        {
+          "seed": 20260928,
+          "epochs": 18,
+          "file": "forward_1_20260928.npz",
+          "sha256": "9aef5502c0cf1c4ef2797d17c045e2627d00b347dd12c1ccb409afb24cdbf737",
+          "source_sha256": "6006f12077ea147cf912906d023285485f6ca380142ab631dafd771f2e936147"
+        },
+        {
+          "seed": 20261023,
+          "epochs": 13,
+          "file": "forward_1_20261023.npz",
+          "sha256": "b0911fc5c36d6cd00f2e41e3b156a686a54f2497175e7550e3f5136254e95260",
+          "source_sha256": "f013c113006ec3d174279ea19151e4e42e79db002e445dd5382a7028b6c72c0f"
+        },
+        {
+          "seed": 20261024,
+          "epochs": 9,
+          "file": "forward_1_20261024.npz",
+          "sha256": "e6749078602e6ea5343a3036cd983bb88c69ba8a15019b67412aa41db2b0da2a",
+          "source_sha256": "db0899c52a669a0a9ccf5bbb5d475a4c0f84e556bc1874dbe1782d6c195d80a3"
+        }
+      ]
+    },
+    "forward_2": {
+      "source_recordings": [
+        "first_day",
+        "second_night",
+        "third_day",
+        "fourth_night",
+        "fifth_day",
+        "sixth_day",
+        "seventh_night",
+        "eighth_day",
+        "ninth_night",
+        "tenth_day",
+        "eleventh_day",
+        "twelfth_night",
+        "thirteenth_day",
+        "fourteenth_day",
+        "fifteenth_night",
+        "sixteenth_day",
+        "seventeenth_night"
+      ],
+      "members": [
+        {
+          "seed": 20260928,
+          "epochs": 11,
+          "file": "forward_2_20260928.npz",
+          "sha256": "79bad43f0d693a10efe270d0d3be5ecfeffb3cbde7c011063af9d6dabce7a98e",
+          "source_sha256": "0fa40cadcef45cde8316069d63a6a7f5ebc89bf579a115f8a3382ac7b49fb8a3"
+        },
+        {
+          "seed": 20261023,
+          "epochs": 5,
+          "file": "forward_2_20261023.npz",
+          "sha256": "9e97a7b27a5b5c2ef5c67b535b0e086da8c2b80ba1554dc67d3477c8a851d372",
+          "source_sha256": "16ca42c65ffbeebe52cba3b8b18add031174f0cbcea0011bfc6a80d36ebd8abd"
+        },
+        {
+          "seed": 20261024,
+          "epochs": 16,
+          "file": "forward_2_20261024.npz",
+          "sha256": "ad99f3dd566df23cf361d9b60f4f9b4562178b877b1c94d9151ea768465f28ab",
+          "source_sha256": "dd2eb8c13327e5e53ac89bf434d9955cf24602848cc1f57408c4e521cf213710"
+        }
+      ]
+    },
+    "forward_3": {
+      "source_recordings": [
+        "first_day",
+        "second_night",
+        "third_day",
+        "fourth_night",
+        "fifth_day",
+        "sixth_day",
+        "seventh_night",
+        "eighth_day",
+        "ninth_night",
+        "tenth_day",
+        "eleventh_day",
+        "twelfth_night",
+        "thirteenth_day",
+        "fourteenth_day",
+        "fifteenth_night",
+        "sixteenth_day",
+        "seventeenth_night",
+        "eighteenth_day",
+        "nineteenth_day",
+        "twenty_night"
+      ],
+      "members": [
+        {
+          "seed": 20260928,
+          "epochs": 11,
+          "file": "forward_3_20260928.npz",
+          "sha256": "e98bbb8525bf5fc05840150f29253b207e08e40f6537ce2d36bcf24d65b6f310",
+          "source_sha256": "6df10b340c0f1b51f81981732acc818d575eeb113d28549162a19546666838ab"
+        },
+        {
+          "seed": 20261023,
+          "epochs": 10,
+          "file": "forward_3_20261023.npz",
+          "sha256": "b7ad87fd0e8d6a450bb7026c4cff781c3a9ab835daadd588d04e1b8c918dc81e",
+          "source_sha256": "bc8dfe9fb81fa4e70d3b8286aba7d613bada5fdb83961a34ca7093591dc6b9fc"
+        },
+        {
+          "seed": 20261024,
+          "epochs": 5,
+          "file": "forward_3_20261024.npz",
+          "sha256": "35af993745ca74af064ccd8d7c5e418eff6a9a7208df39cab4269f74a71944f9",
+          "source_sha256": "5036e114955ac9518c830037f0f8bc77896bb5399de534422400e7b6d941f0e8"
+        }
+      ]
+    },
+    "forward_4": {
+      "source_recordings": [
+        "first_day",
+        "second_night",
+        "third_day",
+        "fourth_night",
+        "fifth_day",
+        "sixth_day",
+        "seventh_night",
+        "eighth_day",
+        "ninth_night",
+        "tenth_day",
+        "eleventh_day",
+        "twelfth_night",
+        "thirteenth_day",
+        "fourteenth_day",
+        "fifteenth_night",
+        "sixteenth_day",
+        "seventeenth_night",
+        "eighteenth_day",
+        "nineteenth_day",
+        "twenty_night",
+        "twentyone_day",
+        "twentytwo_day",
+        "twentythree_night"
+      ],
+      "members": [
+        {
+          "seed": 20260928,
+          "epochs": 1,
+          "file": "forward_4_20260928.npz",
+          "sha256": "81519a6598bdd9a0e8688b522e5a0cbab3384c9772d5840f5a85a74579782cf8",
+          "source_sha256": "02bcc9d16ee05b4284976229c8b384c7e76d8c9764a0ddda5359c1f5a6a381e5"
+        },
+        {
+          "seed": 20261023,
+          "epochs": 1,
+          "file": "forward_4_20261023.npz",
+          "sha256": "2d04b044531d62a931299863804cb162123ad897f85d752fc07d6f39363ca56e",
+          "source_sha256": "a6b4b18311e9d44330f5b01f5e1a907746303587bded3b9aa842fd363a5ff920"
+        },
+        {
+          "seed": 20261024,
+          "epochs": 1,
+          "file": "forward_4_20261024.npz",
+          "sha256": "552a5fe89ede88aad99d6c0b2b334cdd2d2d3e952dfa1e17f8def38e6fc60325",
+          "source_sha256": "f45c2c88d9f04a48b873979d6cb9ee8db2b700697f1528a850386289ea393421"
+        }
+      ]
+    },
+    "all26_single": {
+      "source_recordings": [
+        "eighteenth_day",
+        "eighth_day",
+        "eleventh_day",
+        "fifteenth_night",
+        "fifth_day",
+        "first_day",
+        "fourteenth_day",
+        "fourth_night",
+        "nineteenth_day",
+        "ninth_night",
+        "second_night",
+        "seventeenth_night",
+        "seventh_night",
+        "sixteenth_day",
+        "sixth_day",
+        "tenth_day",
+        "third_day",
+        "thirteenth_day",
+        "twelfth_night",
+        "twenty_night",
+        "twentyfive_day",
+        "twentyfour_day",
+        "twentyone_day",
+        "twentysix_night",
+        "twentythree_night",
+        "twentytwo_day"
+      ],
+      "members": [
+        {
+          "seed": null,
+          "epochs": null,
+          "file": "all26_single.npz",
+          "sha256": "5d38e9ef5d45aab773480289627add8e803662a50a674a1a4b20c339e266b509",
+          "source_sha256": "5f06fda60198aa7c584aceeea8e1abc6bef02b7e6f9b8297e2eac5b76f202584"
+        }
+      ]
+    }
+  },
+  "sequence_channels": [
+    "co2",
+    "tvoc",
+    "eco2",
+    "temp",
+    "motion_frac",
+    "time_since_motion_s",
+    "co2_rate",
+    "tvoc_rate",
+    "eco2_co2_div",
+    "co2_dev",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "snapshot_features": [
+    "co2",
+    "tvoc",
+    "eco2",
+    "temp",
+    "motion_frac",
+    "co2_rate",
+    "co2_rate_1m",
+    "co2_rate_10m",
+    "tvoc_rate",
+    "temp_rate",
+    "co2_roll_mean",
+    "co2_roll_std",
+    "tvoc_roll_mean",
+    "tvoc_roll_std",
+    "motion_count_60s",
+    "time_since_motion_s",
+    "motion_density_10m",
+    "motion_hold_1m",
+    "motion_hold_3m",
+    "motion_hold_5m",
+    "motion_hold_10m",
+    "motion_count_5m",
+    "motion_count_15m",
+    "tvoc_co2_ratio",
+    "eco2_co2_div",
+    "co2_dev",
+    "tvoc_dev",
+    "temp_dev",
+    "gas_up_no_motion",
+    "motion_no_gas",
+    "gas_index",
+    "co2_persist_min",
+    "tvoc_persist_min",
+    "co2_fall_persist_min",
+    "hour_sin",
+    "hour_cos"
+  ]
+}
